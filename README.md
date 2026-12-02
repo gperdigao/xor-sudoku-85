@@ -34,3 +34,9 @@ gzip -dc whole-49.lrat.gz | ./xor-rup-check whole-49.cnf
 Choose one open row in `cases.csv` and open its Prove2Me theorem. Verify the exact geometric branch in Lean 4.33.1 with Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. This includes the passage from a Sudoku clue set to the propositional constraints, or a direct proof of the same geometric conclusion. Submit the proof to the existing branch under your own account. The case split already connects those records to the exact-minimum theorem.
 
 The computation and mission were organized by Gonçalo Perdigão with AI assistance. Eppstein and Zhang's work supplies the packed Latin-square construction and its lower bound of 80. The exact question here concerns the displayed grid. [Gonçalo Perdigão](https://prove2.me/users/goncalo-perdigao-8492337a-0156-4738-afbd-f2541e317cbe) · [Eppstein and Zhang, 2026](https://arxiv.org/abs/2607.05728)
+
+## Existing proofs and local Lean sources
+
+The [project register](https://github.com/gperdigao/xor-sudoku-85/blob/main/PROOFS.md) links every fixed-grid theorem and definition listed under this project on the captain’s profile, including accepted supporting results. The two complete local Lean source trees for weights 36 and 49 contain 674 modules. Each root was checked against its exact public case statement. [Lean source download](https://github.com/gperdigao/xor-sudoku-85/releases/download/audit-v1/lean-families-36-and-49.zip) · [Example of a proof checked directly from the public download](https://github.com/gperdigao/xor-sudoku-85/blob/main/examples/whole-49-replay.json)
+
+To replay a stored original certificate directly from GitHub with the compiled independent C checker, run `python verify_stored.py --case whole-49 --checker ./xor-rup-check`.
