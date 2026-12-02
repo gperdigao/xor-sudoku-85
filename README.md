@@ -40,3 +40,5 @@ The computation and mission were organized by Gonçalo Perdigão with AI assista
 The [project register](https://github.com/gperdigao/xor-sudoku-85/blob/main/PROOFS.md) links every fixed-grid theorem and definition listed under this project on the captain’s profile, including accepted supporting results. The two complete local Lean source trees for weights 36 and 49 contain 674 modules. Each root was checked against its exact public case statement. [Lean source download](https://github.com/gperdigao/xor-sudoku-85/releases/download/audit-v1/lean-families-36-and-49.zip) · [Example of a proof checked directly from the public download](https://github.com/gperdigao/xor-sudoku-85/blob/main/examples/whole-49-replay.json)
 
 To replay a stored original certificate directly from GitHub with the compiled independent C checker, run `python verify_stored.py --case whole-49 --checker ./xor-rup-check`.
+
+The [SHA256SUMS](SHA256SUMS) file covers the compressed downloads. The digests in [cases.csv](cases.csv) identify each uncompressed formula and original proof stream.
