@@ -1,0 +1,10 @@
+{
+  "job": "whole-49",
+  "variables": 880,
+  "initial_clauses": 201151,
+  "verified_deductions": 391957,
+  "propagation_hints": 6582023,
+  "derived_empty_clauses": 1,
+  "input_sha256": "5f488beafb7188dd1f29a64e9952ac865051ff0cc1fca193c9f27ba48223a794",
+  "proof_sha256": "46a9c01b18ab0af9ab934f5948a1e384efb55f01e3cd50bf5ff53ca175fdd0b1"
+}
